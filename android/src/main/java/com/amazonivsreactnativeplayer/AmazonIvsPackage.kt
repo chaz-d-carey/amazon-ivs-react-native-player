@@ -1,4 +1,4 @@
-package com.amazonivsreactnativeplayer
+package com.amazonaws.ivs.reactnative.player
 
 import com.facebook.react.ReactPackage
 import com.facebook.react.bridge.NativeModule
